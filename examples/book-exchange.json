@@ -1,0 +1,12 @@
+{
+  "title": "巷口书房的交换日",
+  "message_id": "book-exchange",
+  "document": "# 巷口书房的交换日\n\n周六，巷口书房以经把第一批旧书摆上了木桌。志愿者把画册按颜色排好，请大家取书前在次核对书单。\n\n#社区手记",
+  "format_checks": ["已识别标题", "段落长度合适", "未发现重复段落"],
+  "risk": {"match": "第一", "context": "第一批", "note": "核实“第一”是否表示排名。当前语境指到书批次，编辑可保留原文。"},
+  "edits": [
+    {"id": "already", "context": "以经", "before": "以", "after": "已", "votes": ["DeepSeek 编辑列表", "DeepSeek 整句", "本地校对器"]},
+    {"id": "again", "context": "在次", "before": "在", "after": "再", "votes": ["DeepSeek 编辑列表", "DeepSeek 整句"]}
+  ],
+  "expected_export": "# 巷口书房的交换日\n\n周六，巷口书房已经把第一批旧书摆上了木桌。志愿者把画册按颜色排好，请大家取书前再次核对书单。\n\n#社区手记"
+}

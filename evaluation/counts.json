@@ -1,0 +1,64 @@
+{
+  "training": {
+    "foundation": "Qwen2.5-1.5B-Instruct",
+    "first_stage_gpu": "RTX 5090",
+    "continuation_gpu": "NVIDIA GeForce GTX 1660 Ti",
+    "continuation_examples": 31961
+  },
+  "local_test": {
+    "corpus": "CSCD-NS",
+    "sentences": 5000,
+    "models": {
+      "B": {
+        "tp": 218,
+        "fp": 422,
+        "fn": 2181
+      },
+      "B-cscd-ns": {
+        "tp": 748,
+        "fp": 452,
+        "fn": 1651
+      }
+    }
+  },
+  "agreement": {
+    "corpus": "CSCD-NS",
+    "sentences_with_both_predictions": 4607,
+    "deepseek": {
+      "hit": 1540,
+      "proposed": 3441
+    },
+    "both": {
+      "hit": 627,
+      "proposed": 725
+    }
+  },
+  "clean_controls": {
+    "articles": 60,
+    "clean_sentences": 864,
+    "local_changed": 11,
+    "deepseek_changed": 73
+  },
+  "parser_development": {
+    "articles": 73,
+    "gold": 627,
+    "strict_hits": 397,
+    "lenient_hits": 466
+  },
+  "holdout": {
+    "selection_articles": 80,
+    "natural_articles": 10,
+    "three_votes": {
+      "hit": 43,
+      "proposed": 78
+    }
+  },
+  "source_report_sha256": {
+    "training": "2dfbfd1d84860ad2341f96712972c749b39b38e1f4f87a94f8346ea26793f097",
+    "local_test": "52e70e10112adca372b94226a7ac6557c05bf04ab09e9a2f750e61baf3dad65d",
+    "historical_and_holdout": "03bb59499b3b39f6b38ae4d7c33f223497300df95bfaa97edc7a49299101f374",
+    "holdout_split": "a655ecdb765f8948ebae1a91541c37697180a387254143da828d6d51d7a268b1",
+    "clean_controls": "145a491f94b5ffa593884dca8b20691ccea8502ea5bc57187c86ba561a590f0e",
+    "parser_development": "6a98c5c1987cdec5e36e2c6840b9811142c9a306a5a41e9a363aba3c2ddb60db"
+  }
+}

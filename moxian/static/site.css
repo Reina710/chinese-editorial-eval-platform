@@ -1,0 +1,70 @@
+:root {
+  color-scheme: light;
+  --paper: #f6f4ec;
+  --card: #fffef9;
+  --ink: #182d27;
+  --muted: #4c6058;
+  --rule: #cbd0c4;
+  --green: #23543f;
+  font-family: "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); }
+[hidden] { display: none !important; }
+.mast { display: flex; align-items: center; gap: 13px; padding: 14px max(5vw, 22px); background: var(--ink); color: #fbf8ed; }
+.seal { border: 1px solid #cedecb; border-radius: 8px; padding: 2px 8px; font: 700 23px "Noto Serif SC", SimSun, serif; }
+.brand, h1, h3 { font-family: "Noto Serif SC", SimSun, Georgia, serif; }
+.brand { font-size: 23px; font-weight: 700; }
+.context { margin-left: 10px; color: #c0d4c7; font-size: 14px; }
+.mast a { margin-left: auto; color: #d5e6d7; font-size: 14px; }
+main { max-width: 1180px; margin: 0 auto; padding: 28px 32px 55px; }
+.kicker { display: flex; align-items: center; gap: 9px; color: var(--green); font-size: 13px; font-weight: 650; }
+.kicker i { width: 20px; height: 2px; background: var(--green); }
+h1 { margin: 5px 0; font-size: clamp(34px, 4vw, 50px); letter-spacing: -2px; }
+.intro, .minor, .role p, #ref { color: var(--muted); }
+.intro { margin: 4px 0 18px; }
+.panel { border: 1px solid var(--rule); border-radius: 11px; background: var(--card); padding: 18px 21px; }
+.bar, .foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+h2 { margin: 0; font-size: 19px; }
+h3 { margin: 12px 0 5px; font-size: 24px; }
+.bar > span, .minor { font-size: 13px; color: var(--muted); }
+.minor { margin: 0 0 2px; }
+pre { font: inherit; font-size: 18px; line-height: 1.75; white-space: pre-wrap; overflow-wrap: anywhere; margin: 14px 0; }
+button, a { font: inherit; }
+button { cursor: pointer; background: var(--green); color: #fff; border: 1px solid var(--green); border-radius: 7px; padding: 8px 13px; font-size: 15px; font-weight: 600; }
+button b { margin-left: 9px; }
+button:hover:not(:disabled) { filter: brightness(1.13); }
+button:disabled { opacity: .5; cursor: default; }
+.secondary { color: var(--green); background: transparent; border-color: var(--rule); }
+button:focus-visible, a:focus-visible { outline: 3px solid #c37337; outline-offset: 2px; }
+.deskbar { margin: 4px 0 10px; }
+.roles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; margin-bottom: 12px; }
+.role { background: var(--card); border: 1px solid var(--rule); border-top: 4px solid var(--green); border-radius: 9px; padding: 12px 15px; }
+.role.writer { border-top-color: #7860a0; }
+.role.audit { border-top-color: #bf7b38; }
+.role > span { font-size: 13px; font-weight: 650; }
+.role h3 { margin: 4px 0; font-size: 21px; }
+.role p { margin: 0; font-size: 14px; line-height: 1.55; }
+.columns { display: grid; grid-template-columns: 1.16fr 1fr; gap: 11px; align-items: stretch; }
+.columns .bar, #output .bar { padding-bottom: 9px; border-bottom: 1px solid var(--rule); }
+.manuscript pre { font-family: "Noto Serif SC", SimSun, serif; font-size: 19px; }
+mark { background: #fae7bf; border-bottom: 2px solid #b77422; color: inherit; }
+.edit { padding: 10px 0; border-bottom: 1px dashed var(--rule); }
+.edit:last-child { border: 0; padding-bottom: 0; }
+.change { display: flex; gap: 8px; align-items: baseline; font-size: 18px; }
+.change strong { color: #1c6a44; }
+.change small { margin-left: auto; color: var(--muted); font-size: 12px; }
+.actions { display: flex; gap: 7px; align-items: center; flex-wrap: wrap; margin-top: 7px; }
+.actions button { padding: 3px 9px; font-size: 13px; }
+.decision { font-size: 13px; font-weight: 600; color: var(--green); }
+.foot { margin: 12px 0; }
+#ref, #snapshot { font-family: Consolas, "Microsoft YaHei", monospace; font-size: 13px; }
+#status { color: var(--green); font-weight: 650; margin: 12px 0; }
+#download { display: inline-block; color: var(--green); font-weight: 650; }
+@media (max-width: 760px) {
+  .context { display: none; }
+  main { padding: 20px 15px 35px; }
+  .columns, .roles { grid-template-columns: 1fr; }
+  .panel, .role { padding: 14px; }
+  pre { font-size: 16px; }
+}

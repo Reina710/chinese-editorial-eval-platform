@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>墨线编辑部 · 公开回放</title>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/app.js" defer></script>
+</head>
+<body>
+  <header class="mast">
+    <span class="seal" aria-hidden="true">墨</span>
+    <span class="brand">墨线编辑部</span>
+    <span class="context">中文稿件审校评测平台</span>
+    <a href="/docs">接口文档 ↗</a>
+  </header>
+  <main>
+    <div class="kicker"><i></i> 本机回放 · 虚构来稿</div>
+    <h1>从来稿到终稿</h1>
+    <p class="intro">使用一次真实验收留存的校对结果，逐条决定这篇稿子怎样改。</p>
+    <article id="inbox" class="panel">
+      <div class="bar"><h2>对话中的成稿</h2><span>已收到</span></div>
+      <h3 id="case-title"></h3>
+      <pre id="message"></pre>
+      <button id="send" disabled>将这条消息送审 <b>→</b></button>
+    </article>
+    <section id="desk" hidden>
+      <div class="bar deskbar">
+        <div><p class="minor">正在审阅</p><h2 id="review-title"></h2></div>
+        <button id="repeat" class="secondary">重复送审</button>
+      </div>
+      <div class="roles">
+        <div class="role writer"><span>文案 · 小文</span><h3>稿件格式</h3><p id="format"></p></div>
+        <div class="role audit"><span>合规 · 小审</span><h3>“第一批”</h3><p id="risk"></p></div>
+        <div class="role proof"><span>校对 · 小校</span><h3 id="proof-count"></h3><p>模型提供候选，编辑确认每一处改动。</p></div>
+      </div>
+      <div class="columns">
+        <article class="panel manuscript"><div class="bar"><h2>原文批注</h2></div><pre id="annotated"></pre></article>
+        <article class="panel"><div class="bar"><h2>编辑终审</h2><span id="counter"></span></div><div id="edits"></div></article>
+      </div>
+      <div class="foot"><span id="ref"></span><button id="export">导出终稿 <b>↓</b></button></div>
+      <article id="output" class="panel" hidden>
+        <div class="bar"><h2>已导出的终稿</h2><span id="snapshot"></span></div>
+        <pre id="final-text"></pre><a id="download" download="巷口书房的交换日.txt">下载 TXT ↓</a>
+      </article>
+    </section>
+    <p id="status" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>
